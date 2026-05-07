@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Kaggle data and generated artifacts can be large.
+data/raw/*.csv
+data/processed/*.csv
+models/*.joblib
+outputs/*.csv
+outputs/*.json
+outputs/figures/*.png
+submission.csv
+
